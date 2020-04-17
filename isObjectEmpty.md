@@ -1,5 +1,3 @@
-# isObjectEmpty
-
 This function will return a boolean comparing if an object is empty.
 
 For an object be considered as empty it is verified if:

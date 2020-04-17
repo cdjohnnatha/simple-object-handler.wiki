@@ -1,5 +1,3 @@
-# objectKeys
-
 It will return an array with all params key name as a string.
 
 ```

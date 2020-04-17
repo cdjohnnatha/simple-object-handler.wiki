@@ -1,5 +1,3 @@
-# isObjectNotEmpty
-
 It the opposite of isObjectEmpty and it will return a boolean, comparing if the object is not empty; 
 
 ```

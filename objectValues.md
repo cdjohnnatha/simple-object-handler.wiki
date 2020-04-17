@@ -1,5 +1,3 @@
-# objectValues
-
 It will return an array with all parameters values.
 
 ```
